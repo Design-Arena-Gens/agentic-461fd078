@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --background: #05060f;
+  --foreground: #f8fafc;
+  --accent-mango: #fbbf24;
+  --accent-gulabi: #f472b6;
+  --accent-neem: #34d399;
+  --accent-jalwa: #60a5fa;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent-mango: var(--accent-mango);
+  --color-accent-gulabi: var(--accent-gulabi);
+  --color-accent-neem: var(--accent-neem);
+  --color-accent-jalwa: var(--accent-jalwa);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.02em;
+}
